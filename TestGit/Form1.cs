@@ -21,6 +21,7 @@ namespace TestGit
         {
             Console.WriteLine("A1111111111");
             Console.WriteLine("A2222222222");
+            Console.WriteLine("这是A改的");
             Console.WriteLine("这是B改的");
         }
     }
