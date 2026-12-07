@@ -20,6 +20,7 @@ namespace TestGit
         private void Form1_Load(object sender, EventArgs e)
         {
             Console.WriteLine("A1111111111");
+            Console.WriteLine("A2222222222");
         }
     }
 }
